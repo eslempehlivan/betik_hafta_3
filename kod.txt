@@ -1,0 +1,183 @@
+f = open("turkmenistan.txt",'r', encoding='utf-8')
+print(f.read())
+
+
+//////////////////////////
+f = open("turkmenistan.txt",'r', encoding='utf-8')
+print(f.read())
+
+with open("turkmenistan.txt", "a") as f:
+  f.write("burak")
+
+
+/////////////////
+
+f = open("turkmenistan.txt",'r', encoding='utf-8')
+print(f.read())
+
+with open("turkmenistan.txt", "a") as f:
+  f.write("nasiba")
+
+
+/////////////
+f = open("turkmenistan.txt",'r', encoding='utf-8')
+print(f.read())
+
+with open("turkmenistan.txt", "a") as f:
+  f.write("nasiba")
+  
+f = open("turkmen.txt", "x")
+
+
+/////////////////////
+try:
+  f = open("turkmen.txt", "x")
+except:
+  print('böyle bir dosya mevcut başka bir isim dene')
+
+////////////////////////////////////
+
+isimler=['eren','nasiba','guncha','gulsenem','ırmak']
+for isim in isimler:
+  print(isim)
+
+////////////////
+
+szl = {
+  'isim': 'eslem ceren',
+  'yas': '21',
+  'cinsiyet':'kadın',
+  'dogum_yeri':'zeytinburnu'
+}
+for i in szl:
+  print(i)
+///////////////////////
+szl = {
+  'isim': 'eslem ceren',
+  'yas': '21',
+  'cinsiyet':'kadın',
+  'dogum_yeri':'zeytinburnu'
+}
+for i in szl.values():
+  print(i)
+////////////
+szl = {
+  'isim': 'eslem ceren',
+  'yas': '21',
+  'cinsiyet':'kadın',
+  'dogum_yeri':'zeytinburnu'
+}
+for i in szl.values():
+  print(i)
+    
+print(szl['yas'])
+
+
+////////////////
+
+ogrenciler=[{
+  'isim': 'eslem ceren',
+  'yas': '21',
+  'cinsiyet':'kadın',
+  'dogum_yeri':'zeytinburnu'
+},
+ {
+  'isim': 'veli',
+  'yas': '25',
+  'cinsiyet':'erkek',
+  'dogum_yeri':'istanbul'
+},
+ {
+  'isim': 'aysu',
+  'yas': '23',
+  'cinsiyet':'kadın',
+  'dogum_yeri':'kadıköy'
+}]
+
+from abc import *       # bu kodla farklı dosyadan çağırıyoruz öğrencileri
+for i in ogrenciler:
+    print(i)
+
+/////////////////////
+from abc import *
+for i in ogrenciler:
+    if i['cinsiyet']=='kadın':
+        print(i)
+//////////////////////
+    print(i)
+    print(i['yas'])
+    #szl['yas']
+/////////////////////
+
+from abc import *
+for i in ogrenciler:
+    
+    if i['cinsiyet'] == 'kadın' and i['yas']<20:
+        print(i)
+
+/////////////////////////
+from abc import *
+for i in ogrenciler:
+    if i['cinsiyet'] == 'kadın' and i['yas']<20:
+        with open("turkmenistan.txt", "a") as f:
+            f.write(str(i))
+//////////////////////
+from abc import *
+s=''
+for i in ogrenciler:
+    if i['cinsiyet'] == 'kadın' and i['yas']<20:
+       s=i
+print(s)
+print(type(s))
+s=str(s)
+print(type(s))
+with open("turkmenistan.txt", "w",encoding='utf-8' ) as f:
+    f.write(s)
+
+//////////
+
+def serhat():
+  pass
+///////////////
+
+from trc import *
+
+for bilgi in bilgiler:
+    print(bilgi)
+
+/////////////
+from trc import *
+sayac=0
+for bilgi in bilgiler:
+    sayac+=1
+    print(bilgi)
+    print(sayac)
+
+////////////////
+from trc import *
+sayac=0
+for bilgi in bilgiler:
+    print(bilgi['status'])
+
+////////////////
+from trc import *
+sayac=0
+for bilgi in bilgiler:
+    sayac+=1
+    print(bilgi['status'])
+    print(sayac)
+
+//////////////
+from trc import *
+sayac=0
+for bilgi in bilgiler:
+    sayac+=1
+    try:
+        print(bilgi['status'])
+    except:
+        pass
+    print(sayac)
+
+//////////////
+
+
